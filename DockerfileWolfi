@@ -17,7 +17,7 @@ RUN python -m venv /app/venv
 COPY requirements.txt /app/
 RUN  pip install --no-cache-dir -r requirements.txt
 
-FROM cgr.dev/chainguard/python:latest@sha256:b969ffa5d847b5acd28bd18b12d5b6631cb69c8289f03b309e19b68608724dc6
+FROM cgr.dev/chainguard/python:latest@sha256:ea8da0eebd0c6105286dfb7e69897f8df87cb49308dfa906ef44600b3dbe5e1f
 
 ENV PYTHONUNBUFFERED=1
 ENV PATH="/app/bin:$PATH"
